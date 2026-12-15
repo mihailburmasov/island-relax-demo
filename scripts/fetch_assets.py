@@ -12,7 +12,7 @@ IMAGES.mkdir(parents=True, exist_ok=True)
 FONTS.mkdir(parents=True, exist_ok=True)
 
 PHOTOS = {
-    "hero-forest.webp": ("1762010969741-c4cdb20aacde", 2200),
+    "hero-summer-lake.webp": ("1781783591238-4982700b967a", 2200),
     "hero-lake.webp": ("1764624572264-5db91ea96fa0", 2200),
     "hotel-room.webp": ("1734599505058-6653a0d8d3ff", 1000),
     "lodge.webp": ("1687614706800-22f780f2cb11", 1000),

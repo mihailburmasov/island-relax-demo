@@ -20,7 +20,7 @@
 
 | Сюжет | Автор | Источник |
 | --- | --- | --- |
-| Пруд и сосны на первом экране | Barnabas Davoti | https://unsplash.com/photos/lTibqV4em9w |
+| Солнечное лесное озеро на первом экране | Georgii Eletskikh | https://unsplash.com/photos/634T_rloh0w |
 | Летний пруд | Rowan Heuvel | https://unsplash.com/photos/9X9KkyF_7oc |
 | Номер | Iglucraft | https://unsplash.com/photos/Xl5yRCCh_Iw |
 | Дом у воды | Nils Söderman | https://unsplash.com/photos/4UWudQOjPY4 |
